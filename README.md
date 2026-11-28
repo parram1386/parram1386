@@ -27,6 +27,17 @@ I'm an aspiring software developer interested in web development, backend system
 - Python fundamentals
 - Writing clean and maintainable code
 
+## GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=parram1386&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true" alt="GitHub statistics" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=parram1386&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true" alt="Most used languages" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=parram1386&amp;theme=github-dark-blue&amp;hide_border=true" alt="GitHub contribution streak" />
+</p>
+
 ---
 
 [GitHub](https://github.com/parram1386) · [Portfolio](https://parram1386.github.io/portfolio-template/)
