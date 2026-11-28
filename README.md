@@ -1,14 +1,32 @@
-## Hi there 👋 i am parham.
+# Hi, I'm Parham 👋
 
-frontend Developer
+I'm an aspiring software developer interested in web development, backend systems and practical IT solutions. I enjoy building projects, solving problems and improving my programming skills.
 
-I am a passionate software developer who loves building things that live on the internet. I thrive on learning new technologies and solving complex problems with clean, efficient code.
+## Technologies & Tools
 
-**Languages**| javascript
-**Frontend**| Tailwind CSS, HTML/CSS
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
+## Projects
 
+| Project | Description |
+| --- | --- |
+| IT Helpdesk | Ticket management system using Node.js and REST APIs. |
+| TaskFlow | Task manager with search, filters and local storage. |
+| [Front-End Portfolio](https://parram1386.github.io/portfolio-template/) | Responsive portfolio built with HTML, CSS, Tailwind CSS and JavaScript. |
 
+## Currently Learning
 
-- I’m currently working on a Website Template/Theme.
-- I’m currently learning js.
+- Backend development with Node.js
+- REST APIs and HTTP requests
+- Python fundamentals
+- Writing clean and maintainable code
+
+---
+
+[GitHub](https://github.com/parram1386) · [Portfolio](https://parram1386.github.io/portfolio-template/)
