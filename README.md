@@ -28,11 +28,13 @@ I'm a software developer who enjoys building useful applications, exploring new 
 
 ## GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=parram1386&show_icons=true&theme=tokyonight&hide_border=true)
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=parram1386&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=parram1386&layout=compact&theme=tokyonight&hide_border=true)
+![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=parram1386&theme=tokyonight)
+![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=parram1386&theme=tokyonight)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=parram1386&theme=tokyonight&hide_border=true)
+![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=parram1386&theme=tokyonight)
+![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=parram1386&theme=tokyonight&utcOffset=4)
 ---
 
 [GitHub](https://github.com/parram1386) · [Portfolio](https://parram1386.github.io/portfolio-template/)
