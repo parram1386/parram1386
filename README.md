@@ -1,7 +1,6 @@
-# Hi, I'm Parham 👋
+# Hi, 
 
-I'm an aspiring software developer interested in web development, backend systems and practical IT solutions. I enjoy building projects, solving problems and improving my programming skills.
-
+I'm a software developer who enjoys building useful applications, exploring new technologies, and learning different programming languages through hands-on projects.
 ## Technologies & Tools
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -29,15 +28,11 @@ I'm an aspiring software developer interested in web development, backend system
 
 ## GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=parram1386&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true" alt="GitHub statistics" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=parram1386&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true" alt="Most used languages" height="165" />
-</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=parram1386&show_icons=true&theme=tokyonight&hide_border=true)
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=parram1386&amp;theme=github-dark-blue&amp;hide_border=true" alt="GitHub contribution streak" />
-</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=parram1386&layout=compact&theme=tokyonight&hide_border=true)
 
+![GitHub Streak](https://streak-stats.demolab.com?user=parram1386&theme=tokyonight&hide_border=true)
 ---
 
 [GitHub](https://github.com/parram1386) · [Portfolio](https://parram1386.github.io/portfolio-template/)
