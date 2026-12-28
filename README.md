@@ -30,11 +30,11 @@ I'm a software developer who enjoys building useful applications, exploring new 
 
 ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=parram1386&theme=tokyonight)
 
-![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=parram1386&theme=tokyonight)
+
 ![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=parram1386&theme=tokyonight)
 
 ![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=parram1386&theme=tokyonight)
-![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=parram1386&theme=tokyonight&utcOffset=4)
+
 ---
 
 [GitHub](https://github.com/parram1386) · [Portfolio](https://parram1386.github.io/portfolio-template/)
