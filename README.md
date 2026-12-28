@@ -29,12 +29,8 @@ I'm a software developer who enjoys building useful applications, exploring new 
 ## GitHub Stats
 
 ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=parram1386&theme=tokyonight)
-
-
 ![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=parram1386&theme=tokyonight)
-
 ![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=parram1386&theme=tokyonight)
-
 ---
 
 [GitHub](https://github.com/parram1386) · [Portfolio](https://parram1386.github.io/portfolio-template/)
