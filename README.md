@@ -27,7 +27,6 @@ I'm a software developer who enjoys building useful applications, exploring new 
 - Writing clean and maintainable code
 
 ## GitHub Stats
-
 ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=parram1386&theme=tokyonight)
 ![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=parram1386&theme=tokyonight)
 ---
